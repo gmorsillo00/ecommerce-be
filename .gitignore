@@ -1,0 +1,31 @@
+# Ambiente Python locale (ricreabile con `uv venv && uv pip install -e ".[dev]"`)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Cache degli strumenti
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Configurazione locale: **mai** in repo. Il modello è ../.env.example.
+.env
+.env.*
+!.env.example
+
+# Editor e sistema
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Log
+*.log

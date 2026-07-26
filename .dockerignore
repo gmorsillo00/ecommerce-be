@@ -1,0 +1,40 @@
+# Contesto di build minimo: meno byte da inviare al daemon, cache più stabile.
+
+# --- ambienti Python locali ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# --- cache di strumenti ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- versionamento ed editor ---
+.git/
+.gitignore
+.idea/
+.vscode/
+*.swp
+
+# --- segreti e configurazioni locali (in container arrivano dall'ambiente) ---
+.env
+.env.*
+!.env.example
+
+# --- i test non entrano nell'immagine: pytest è una dipendenza dev, non installata ---
+tests/
+
+# --- documentazione e artefatti vari ---
+*.md
+*.log
+dist/
+build/
+Dockerfile
+.dockerignore
