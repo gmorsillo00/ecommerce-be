@@ -104,15 +104,16 @@ effettivo: da chiarire.
 
 ## CI / versioning / branch
 
-- **CI: nessuna** — nessun `.github/workflows` né `bitbucket-pipelines.yml` nel repo
-  (da predisporre se serve pipeline su Bitbucket). Lint/test si lanciano a mano
+- **CI: nessuna** — nessun `.github/workflows` nel repo (da predisporre come
+  GitHub Actions, se serve). Lint/test si lanciano a mano
   (`ruff check .`, `pytest`).
 - Versione applicativa `1.0.0` (`pyproject.toml` / `VERSION`). Nessun tag git presente.
 - Branch di default: **`main`**. Storico attuale: un solo commit iniziale.
 
 ## Contesto
 
-- Remote: GitHub `gmorsillo00/ecommerce-be` (`origin`); copia su Bitbucket `morsillo/personal-ecommerce-be` come remote `bitbucket`, secondario.
+- Remote: GitHub `gmorsillo00/ecommerce-be` (`origin`). Unico remote: la copia su
+  Bitbucket è stata eliminata il 2026-11-28.
 - Repo gemello frontend: `ecommerce-fe` (Angular 22 SSR "storefront", Tailwind) in
   `~/projects/personal/aurelia/frontend/`, consuma questa API.
 - Parte dell'infrastruttura personale in `~/projects/personal/` (vedi README lì) e
