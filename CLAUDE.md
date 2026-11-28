@@ -112,11 +112,11 @@ effettivo: da chiarire.
 
 ## Contesto
 
-- Remote: Bitbucket `morsillo/personal-ecommerce-be` (mirror; GitHub in dismissione).
+- Remote: GitHub `gmorsillo00/ecommerce-be` (`origin`); copia su Bitbucket `morsillo/personal-ecommerce-be` come remote `bitbucket`, secondario.
 - Repo gemello frontend: `ecommerce-fe` (Angular 22 SSR "storefront", Tailwind) in
   `~/projects/personal/aurelia/frontend/`, consuma questa API.
 - Parte dell'infrastruttura personale in `~/projects/personal/` (vedi README lì) e
-  documentata su Confluence (Personal Hub).
+  descritta nel README di `~/projects/personal/`.
 - Segreti/credenziali: SOLO in `~/projects/personal/secrets/`, mai nel repo.
 - Nota: `app/core/config.py` contiene **default di solo sviluppo** (es. `JWT_SECRET`,
   `ADMIN_PASSWORD`, `DEMO_CUSTOMER_PASSWORD`, secret dei webhook) usati come fallback
